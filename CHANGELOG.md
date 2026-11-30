@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1
+
+- 新增 npm 发布通道：版本 0.1.1；`.github/workflows/release.yml` 在推 `v*` tag 时，若仓库配置了 `NPM_TOKEN` secret 就自动执行 `npm publish --access public`（未配置时该步骤跳过，GitHub Release 仍照常创建）。
+- 新增插件市场收录准备：已备好 awesome-dsh-plugin 的目录条目 `data/plugins/shu-224224__dsh-outbound.yml`（提交上游 PR 后可在 DSH 插件市场搜索安装）。市场条目指向本仓库 Release 挂的 `dsh-outbound.tgz`，不依赖 npm 发布。
+- README 安装章节补齐四条通道：界面「添加插件」（npm 包名 / 本地目录 / Git 地址）、插件市场、npm 包 CLI、本地 tarball；升级章节同步。
+- 行为无变化：代理策略、配置项、设置页与 0.1.0 相同。
+
 ## 0.1.0
 
 - 安装方式重做，以 DSH 界面 **设置 → 插件 → 添加插件** 为准：支持填 Git 地址、本地目录或本地 tarball。安装器会校验 `dsh.bundle.patch`、把包写进 profile 依赖树与 `dsh.profile.bundles` 并应用包内 patch，之后的 `pnpm install` 不会再把它清掉。

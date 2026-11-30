@@ -1,0 +1,13 @@
+# awesome-dsh-plugin 收录条目
+# 使用方式：把本文件内容复制为 awesome-dsh-plugin 仓库的
+#   data/plugins/shu-224224__dsh-outbound.yml
+# 然后提 PR（一个 PR 最多 3 条，不要手改 README——它由脚本生成）。
+# 收录合并后，dshmarket 等市场会从 awesome-dsh-plugin 生成的 plugins.json
+# 读取本条目，插件更新不需要再改这个文件。
+url: https://github.com/shu-224224/dsh-outbound
+name: shu-224224/dsh-outbound
+category: security
+description:
+  en: "Non-model traffic follows a system or manual HTTP proxy while model requests stay direct, with fail-closed behavior and an explicit emergency direct-host list."
+  zh: "非模型流量跟随系统或手动 HTTP 代理、模型请求保持直连；代理故障时 fail-closed，只放行应急直连名单。"
+tarball: https://github.com/shu-224224/dsh-outbound/releases/latest/download/dsh-outbound.tgz

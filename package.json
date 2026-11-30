@@ -1,6 +1,6 @@
 {
   "name": "dsh-outbound",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Independent outbound proxy policy for DeepSeek Harness: model traffic stays direct, everything else goes through a proxy, and the proxy outage path fails closed with an explicit emergency bypass list.",
   "type": "module",
   "main": "lib/index.js",
