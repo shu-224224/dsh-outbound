@@ -181,9 +181,13 @@ dsh plugin --profile desktop remove dsh-outbound
   ```
 - **彻底清理（可选）**：确认 `cordis.patch.yml` 里没有残留的 `dsh-outbound` 配置（有 `- id: dsh-outbound` 覆盖项的话一并删掉），再检查 `node_modules\dsh-outbound` 是否已删除。
 
-#### 你要卸载我喵？不好用吗喵？我太菜了对不起喵......
+#### 你要卸载我喵？不好用吗喵？我太区了对不起喵......
 
 <img src="./图库/区.jpg" width="320">
+
+#### 骗你的，捅死你喵！捅死你喵！哈！
+
+<img src="./图库/哈气.gif" width="320">
 
 ## 已知边界
 
