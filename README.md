@@ -185,7 +185,7 @@ dsh plugin --profile desktop remove dsh-outbound
 
 <img src="./图库/区.jpg" width="320">
 
-#### 骗你的，捅死你喵！捅死你喵！哈！
+#### 不是你还真卸啊？捅死你喵！捅死你喵！哈！
 
 <img src="./图库/哈气.gif" width="320">
 
